@@ -13,6 +13,8 @@ I build computer vision systems, mostly with **thermal cameras**. I also work on
 |---|---|---|
 | [**thermalkit**](https://github.com/yusuuferkan/thermalkit) | Python toolkit for thermal cameras. It includes Planck radiometry, a FLIR R-JPEG decoder, palettes, a CLI and a Streamlit analyzer. | Python · NumPy · Streamlit |
 | [**rgb-thermal-fusion**](https://github.com/yusuuferkan/rgb-thermal-fusion) | Compares early (4-channel) and late (WBF) RGB + thermal fusion for object detection on FLIR ADAS, evaluated separately for day and night. | PyTorch · YOLOv8 |
+| [**tid-browser-demo**](https://github.com/yusuuferkan/tid-browser-demo) · [▶ live](https://yusuuferkan.github.io/tid-browser-demo/) | Turkish Sign Language recognition that runs entirely in the browser (WebGPU / WebAssembly), no server. | ONNX Runtime Web · JavaScript |
+| [**thermal-edge-detector**](https://github.com/yusuuferkan/thermal-edge-detector) | Runs the thermal detector on small devices: ONNX export, INT8 quantization (3× faster on CPU) and an accuracy-vs-latency study. | ONNX Runtime · NumPy |
 | [**thermal-yolo-distillation**](https://github.com/yusuuferkan/thermal-yolo-distillation) | Distils YOLOv8s into YOLOv8n for person and car detection in thermal video, with COCO zero-shot baselines and a domain-shift analysis. | PyTorch · Ultralytics |
 | [**thermal-super-resolution**](https://github.com/yusuuferkan/thermal-super-resolution) | ×2 / ×4 super-resolution for thermal frames: bicubic vs ESPCN vs EDSR-lite, including how sensor noise caps the achievable gain. | PyTorch |
 | [**pv-thermal-anomaly**](https://github.com/yusuuferkan/pv-thermal-anomaly) | Classifies infrared images of solar modules into 11 defect types or healthy, with Grad-CAM explanations. | PyTorch · scikit-learn |
