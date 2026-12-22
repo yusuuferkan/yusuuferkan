@@ -13,6 +13,10 @@ I build computer vision systems, mostly with **thermal cameras**. I also work on
 |---|---|---|
 | [**thermalkit**](https://github.com/yusuuferkan/thermalkit) | Python toolkit for thermal cameras. It includes Planck radiometry, a FLIR R-JPEG decoder, palettes, a CLI and a Streamlit analyzer. | Python · NumPy · Streamlit |
 | [**rgb-thermal-fusion**](https://github.com/yusuuferkan/rgb-thermal-fusion) | Compares early (4-channel) and late (WBF) RGB + thermal fusion for object detection on FLIR ADAS, evaluated separately for day and night. | PyTorch · YOLOv8 |
+| [**thermal-yolo-distillation**](https://github.com/yusuuferkan/thermal-yolo-distillation) | Distils YOLOv8s into YOLOv8n for person and car detection in thermal video, with COCO zero-shot baselines and a domain-shift analysis. | PyTorch · Ultralytics |
+| [**thermal-super-resolution**](https://github.com/yusuuferkan/thermal-super-resolution) | ×2 / ×4 super-resolution for thermal frames: bicubic vs ESPCN vs EDSR-lite, including how sensor noise caps the achievable gain. | PyTorch |
+| [**pv-thermal-anomaly**](https://github.com/yusuuferkan/pv-thermal-anomaly) | Classifies 12 types of solar-panel defects in infrared images, with Grad-CAM explanations. | PyTorch · scikit-learn |
+| [**visual-odometry-benchmark**](https://github.com/yusuuferkan/visual-odometry-benchmark) | Frame-to-frame visual odometry (ORB, SIFT, KLT; RGB-D and monocular) evaluated on TUM RGB-D, aimed at GPS-denied drones. | OpenCV · NumPy |
 | [**ThermoLens**](https://github.com/yusuuferkan/ThermoLens) | Thermal camera companion app. You can read temperatures, measure, change palettes and export reports. | TypeScript · Expo / React Native |
 | [**TurkishSignLanguage_DETR**](https://github.com/yusuuferkan/TurkishSignLanguage_DETR) | Real-time recognition of 28 Turkish Sign Language words, with a Flask API, a Docker image and a Flutter app. | YOLOv8 · Flask · Flutter |
 | [**Super_RES_GAN**](https://github.com/yusuuferkan/Super_RES_GAN_AA-Hackathon_HUMA) | Hackathon project: ×2 and ×4 image and video super-resolution. | Real-ESRGAN · PyTorch |
