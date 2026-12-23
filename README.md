@@ -1,16 +1,22 @@
 # Hi, I'm Yusuf 👋
 
-I build computer vision systems, mostly with **thermal cameras**. I also work on **sign language recognition** and **autonomous drones**.
+I build machine learning systems. I like projects where a model is measured honestly against a strong baseline, so the result can be trusted, including when it is negative.
 
-- 🌡️ Thermal imaging: radiometry, FLIR R-JPEG decoding, RGB + thermal sensor fusion
-- 👁️ Computer vision and deep learning: object detection (YOLO, DETR), super-resolution, knowledge distillation
+- 👁️ Computer vision: thermal imaging, RGB + thermal fusion, object detection (YOLO, DETR), super-resolution
+- 🗜️ Model compression: knowledge distillation for vision and language models, INT8 deployment
+- 📈 Sequence models: GRU / LSTM forecasting with walk-forward evaluation
+- ✈️ Robotics and aerospace: path planning, drone autonomy (PX4, Isaac Sim), aerodynamic surrogates
 - 🤟 Turkish Sign Language (TİD) recognition
-- 🚁 UAV / drone autonomy: GPS-denied navigation, simulation with Gazebo and Isaac Sim, PX4
 
 ## Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**turkish-bert-distillation**](https://github.com/yusuuferkan/turkish-bert-distillation) | Distils a Turkish BERT offensive-language classifier into DistilBERT, a 4-layer BERT and a BiLSTM, with logit and hidden-state KD, 3 seeds each, plus INT8 CPU latency. | PyTorch · Transformers |
+| [**stock-rnn-forecasting**](https://github.com/yusuuferkan/stock-rnn-forecasting) | GRU and LSTM next-day return forecasts on 30 US stocks with a 10-year walk-forward test. Finding: the small edge over the baseline comes almost entirely from 2020. | PyTorch · pandas |
+| [**airfoil-surrogate**](https://github.com/yusuuferkan/airfoil-surrogate) | A neural surrogate for XFOIL airfoil polars, benchmarked against NeuralFoil, with an out-of-family test and an XFOIL-checked design search. | PyTorch · XFOIL |
+| [**urban-air-mobility-planner**](https://github.com/yusuuferkan/urban-air-mobility-planner) | Energy-aware 3-D path planning for a flying car: A*, RRT* and lidar-based replanning in a city model. | Python · NumPy |
+| [**sr-studio**](https://github.com/yusuuferkan/sr-studio) | Image and video super-resolution app with a measured Real-ESRGAN benchmark (PSNR, SSIM, LPIPS, speed). | PyTorch · Gradio |
 | [**thermalkit**](https://github.com/yusuuferkan/thermalkit) | Python toolkit for thermal cameras. It includes Planck radiometry, a FLIR R-JPEG decoder, palettes, a CLI and a Streamlit analyzer. | Python · NumPy · Streamlit |
 | [**rgb-thermal-fusion**](https://github.com/yusuuferkan/rgb-thermal-fusion) | Compares early (4-channel) and late (WBF) RGB + thermal fusion for object detection on FLIR ADAS, evaluated separately for day and night. | PyTorch · YOLOv8 |
 | [**tid-browser-demo**](https://github.com/yusuuferkan/tid-browser-demo) · [▶ live](https://yusuuferkan.github.io/tid-browser-demo/) | Turkish Sign Language recognition that runs entirely in the browser (WebGPU / WebAssembly), no server. | ONNX Runtime Web · JavaScript |
@@ -29,6 +35,6 @@ Also: [MATLAB blackbody radiation](https://github.com/yusuuferkan/MATLAB) · [Da
 ## Tools I use
 
 **Languages:** Python · TypeScript · C++ · MATLAB
-**ML / CV:** PyTorch · Ultralytics YOLO · OpenCV · NumPy
+**ML / CV:** PyTorch · Hugging Face Transformers · Ultralytics YOLO · OpenCV · NumPy · pandas
 **Robotics:** ROS · PX4 · Gazebo · NVIDIA Isaac Sim
 **Apps:** React Native / Expo · Flutter · Flask · Streamlit · Docker
